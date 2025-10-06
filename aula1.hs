@@ -4,8 +4,15 @@ dobro x = x + x
 
 triplo y = y + y + y
 
-testeFunc w = dobro w + triplo w
+dt w = dobro w + triplo w
 
-verificaIdade x = if x >= 18
-                    then "voce e maior de idade e pode beber"
-                else "nao pode beber"
+media z k = (z + k)/2
+
+ehPar g = if g `mod` 2 == 0
+                then "Eh par"
+              else "Eh impar"
+
+verificaIdade x = if x >= 16
+                    then "Pode votar"
+                 else "nao pode votar"
+
