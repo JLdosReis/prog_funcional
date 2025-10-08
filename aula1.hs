@@ -1,3 +1,5 @@
+-- Aula 1
+
 main = putStrLn "Hello, World!"
 
 dobro x = x + x
@@ -16,3 +18,5 @@ verificaIdade x = if x >= 16
                     then "Pode votar"
                  else "nao pode votar"
 
+-- Aula 2
+midade [x] = length[x+1..2025]
